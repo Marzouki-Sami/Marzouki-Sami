@@ -1,26 +1,31 @@
-## Hi, I’m Sami 👋
+<h1 align="center">Hi, I'm Sami 👋</h1>
 
-Software engineer and Java developer with 3+ years of experience building and maintaining an enterprise PIM/DAM platform.
-Currently based in Tunis 🇹🇳 and **looking for a Java / Spring Boot role in France** 🇫🇷.
+<p align="center">
+  <samp>Software engineer · Java developer from Tunisia 🇹🇳</samp>
+</p>
 
-🇫🇷 *Ingénieur logiciel – Développeur Java Full Stack, à la recherche d’un poste en France.*
+## 🚀 About me
 
-### What I work with
+- 💻 Java developer with 3+ years of experience, mostly on the backend: **Java, Spring Boot, REST APIs**
+- 🤖 Into **generative AI**: I've built with Spring AI and proposed a contribution to it
+- 🛠️ I like turning repetitive work into automated workflows
+- 🧩 Always curious about new tech, from frameworks to hardware
+- 🇫🇷 Open to Java / Spring Boot roles in **France**
+- 📫 Reach me at **samymarzouki502@gmail.com**
 
-- **Backend:** Java (8 to 25), Spring Boot, Apache Wicket, REST APIs, WildFly
-- **Data:** Microsoft SQL Server, MySQL, MariaDB, Redis
-- **Tools:** Git, GitLab CI/CD, Docker, Linux, Gradle, Maven, JUnit
-- **Generative AI:** Spring AI, Google Cloud Vertex AI, RAG, GitHub Copilot
-- **Frontend:** JavaScript, TypeScript, HTML, CSS/SCSS
+## 🛠 Tech stack
 
-### Featured project
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,js,ts,py,html,css,sass,mysql&perline=9" alt="Java, Spring, JavaScript, TypeScript, Python, HTML, CSS, Sass, MySQL" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=docker,linux,git,gitlab,gradle,maven,postman,gcp,wordpress&perline=9" alt="Docker, Linux, Git, GitLab, Gradle, Maven, Postman, Google Cloud, WordPress" />
+</p>
 
-**[spring-shop](https://github.com/Marzouki-Sami/spring-shop)**: an online store built with Java 21 and Spring Boot 3.5. It has a catalog, stock, carts, orders, a back office and a REST API, with role-based security and two-factor sign-in. Also uses Spring Data JPA, Flyway, MySQL, Docker, tests and GitHub Actions CI.
+## 📌 Featured project
 
-### Open source
+**[spring-shop](https://github.com/Marzouki-Sami/spring-shop)**: an online store built with Java 21 and Spring Boot 3.5, with role-based security, two-factor sign-in, tests and CI.
 
-Proposed Google Vertex AI Imagen (image generation) support to [Spring AI](https://github.com/spring-projects/spring-ai).
+## 🔗 Links
 
-### Contact
-
-[LinkedIn](https://www.linkedin.com/in/samy-marzouki/) · samymarzouki502@gmail.com
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samy-marzouki/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samymarzouki502@gmail.com)
